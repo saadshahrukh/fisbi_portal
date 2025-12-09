@@ -1,0 +1,344 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwindcss /aspect-ratio;
+@tailwindcss /gradient;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+:root {
+  /*font family*/
+  --font-poppins: "Poppins", sans-serif;
+
+  /*Colors*/
+  --dark-slate-blue: #33368c;
+  --golden: #ffb703;
+  --titan-white: #f2f2ff;
+  --white: #ffffff;
+  --gray-100: #f5f5f5;
+  --gray-200: #e0e0e0;
+  --gray-300: #9d9d9d;
+  --gray-400: #666666;
+  --gray-500: #555555;
+  --gray-600: #3c3c3c;
+  --gray-700: #2a2a2a;
+  --gray-800: #454545;
+  --gray-900: #1a1a1a;
+  --blue-gradient: linear-gradient(0deg, #33368c 0%, #1b1b4b 100%);
+  --gray-gradient: linear-gradient(0deg, #fafafa 52%, #ffffffd9 100%);
+}
+
+.bg-blue-gradient {
+  background: var(--blue-gradient);
+}
+
+.bg-gray-gradient {
+  background: var(--gray-gradient);
+}
+
+/*checkbox*/
+
+.custom-checkbox {
+  margin-right: 0.5rem;
+  appearance: none;
+  border: 1px solid var(--gray-800);
+  border-radius: 0.125rem;
+  width: 1rem;
+  height: 1rem;
+}
+
+.custom-checkbox:checked {
+  background-color: var(--dark-slate-blue);
+}
+
+.custom-checkbox:focus {
+  border: none;
+  outline: none;
+}
+
+.custom-checkbox:hover {
+  border-color: var(--dark-slate-blue);
+}
+
+.custom-checkbox:hover:checked {
+  background-color: var(--dark-slate-blue);
+}
+
+.disabled-checkbox {
+  background-color: var(--gray-200) !important;
+  cursor: not-allowed !important;
+  border-color: var(--gray-300) !important;
+  pointer-events: none;
+}
+
+.disabled-checkbox:checked {
+  background-color: var(--gray-400) !important;
+  border-color: var(--gray-500) !important;
+}
+
+.disabled-checkbox:focus {
+  outline: none !important;
+  border-color: var(--gray-200) !important;
+}
+
+/* Add this to your global CSS or component-specific styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #ffffff;
+  /* Dark Slate Blue */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: #ffffff;
+  /* Light gray */
+}
+
+/* transition */
+.transition-ease {
+  transition: all 300ms ease-in-out;
+}
+
+/* noificatione */
+.notification-wrapper:hover .notification-dropdown {
+  display: block;
+}
+
+.notification-wrapper .notification-dropdown {
+  display: none;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* NotificationPopup*/
+@import url("https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css");
+
+.notification-popup {
+  z-index: 9999;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.notification-popup.animate__animated.animate__fadeIn {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.milestone-container {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  overflow-x: auto;
+  /* Enable horizontal scrolling */
+  scroll-behavior: smooth;
+  /* Smooth scrolling */
+  scrollbar-width: none;
+  /* Hide scrollbar (Firefox) */
+  -ms-overflow-style: none;
+  /* Hide scrollbar (IE/Edge) */
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.milestone-container::-webkit-scrollbar {
+  display: none;
+  /* Hide scrollbar (Chrome, Safari, Edge) */
+}
+
+.milestone {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: 200px;
+  /* Fixed Width */
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .milestone {
+    width: 150px;
+  }
+}
+
+.form-container {
+  width: 45%;
+  margin: 0 auto;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scroll-hidden {
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-hidden {
+  -ms-overflow-style: none;
+}
+
+/* styles.css or your corresponding stylesheet */
+.sort-icon {
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.sort-icon:hover {
+  color: #00bfae;
+  /* Change this to your desired hover color */
+}
+
+.sort-icon.asc {
+  color: #4caf50;
+  /* Green color for ascending */
+}
+
+.sort-icon.desc {
+  color: #00bfae;
+  /* Change this to your desired hover color */
+}
+
+.sort-icon.default {
+  color: #ffffff;
+  /* Default color for icons */
+}
+
+/* Range Slider Container */
+.range-slider {
+  height: 8px;
+  position: relative;
+  border-radius: 5px;
+  background-color: #e0e0e0;
+  /* Lighter background for clarity */
+}
+
+/* Selected Range Bar */
+.range-selected {
+  position: absolute;
+  height: 100%;
+  background-color: var(--dark-slate-blue);
+  z-index: 1;
+  border-radius: 5px;
+  /* Match slider border radius */
+}
+
+/* Range Input Styles */
+.range-input {
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: none;
+  pointer-events: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* WebKit Range Thumb */
+.range-input::-webkit-slider-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  border: 3px solid #33368c;
+  background-color: var(--dark-slate-blue);
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-appearance: none;
+}
+
+/* Mozilla Range Thumb */
+.range-input::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  border: 3px solid #33368c;
+  background-color: var(--dark-slate-blue);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* Range Indicator Styling */
+.range-indicator {
+  position: absolute;
+  transform: translateX(-50%);
+  background-color: var(--dark-slate-blue);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  z-index: 2;
+  transition: all 0.2s ease;
+}
+
+/* Mobile styles */
+@media only screen and (max-width: 768px) {
+  .form-container {
+    width: 80%;
+    margin: 0 auto;
+    /* Centers the form horizontally */
+  }
+}
+
+/* Hide number input arrows in Chrome, Safari, Edge, and Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide number input arrows in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  /* Add your other styles here */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

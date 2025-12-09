@@ -1,0 +1,40 @@
+FSBi Portal Release Notes  
+========================================  
+Release Number: 1.0.0.0  
+Build Number: 1.0.0.20241205  
+Version Number: v1.0.0  
+---------------------------------------  
+
+Features  
+
+1. Onboarding Buyer, Seller, Broker, and Agent  
+   - Streamlined the onboarding process for buyers, sellers, brokers, and agents with an intuitive and user-friendly interface.  
+   - Integrated validation for user details during the registration process.  
+
+2. Profile Management for Buyer, Seller, Admin, Broker, Agent, and Concierge  
+   - Buyers and sellers can now update and view their profiles with ease.  
+   - Admin users have access to profile management tools to oversee user accounts.  
+   - Profile data now includes enhanced fields for contact details and role-based settings.  
+
+3. Buyer Dashboard  
+   - Introduced a property listing view tailored for buyers to explore available properties.  
+   - Features include property filters, images, and basic details.  
+
+4. Seller Dashboard  
+   - Added a structured dashboard for sellers, designed to integrate property-related data.  
+   - Data integration is in progress, and dashboards are currently displayed without property details.  
+
+5. OTP Verification and Reset Functionality  
+   - Implemented OTP-based verification for enhanced account security during user registration and login.  
+   - Users can reset their credentials via OTP to ensure seamless access recovery.  
+
+----------------------------------------  
+
+Known Issues  
+1. Occasionally, notifications for onboarding may experience delays.  
+2. Buyer dashboard filters are functional but may have minor issues in certain edge cases.  
+3. Lookup functionality is not working as expected.  
+4. Data updates are not reflected for Concierge or Agent roles. Some tabs, such as "My Deals," "Timeline," and "Assigned User," are missing.  
+5. Assigned Vendor functionality is not working properly in the buyer profile.  
+
+========================================  
